@@ -1,0 +1,18 @@
+os parâmetros que recolhemos relativamente às nossas amostras de musgos
+How does surface type, distance to nearest tree and solar exposition affect the moss coverage of phylum Bryophyta, in FCUL campus?
+João Saltão 63428, André Costa 64720 and André Ferreira 63490
+Faculdade de Ciências da Universidade de Lisboa, Lisboa, Portugal
+15-11-2026 to 01-12-2026
+ID,mocope,surtyp,sunexp,ditree,roughn,orient,temp,time,date
+sample ID
+moss coverage in percentage
+surface type (calçada,asfalto,solo, casca de árvore)
+if the sample spends more time exposed to the sun or in the shade during the day
+distance between the moss sample and nearest tree
+roughness of the surface the sample was collected on
+cardinal orientation of the vertical samples (casca de árvore)
+air temperature 
+time when the sample was collected
+date when the sample was collected
+100
+este é o ficheiro metadata
